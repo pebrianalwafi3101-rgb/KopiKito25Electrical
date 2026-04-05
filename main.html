@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kopi kito</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="navbar-logo">
+        <img src="img/logo.jpeg" alt="Kopikito Logo"></a>
+        <div class="navbar-nav">
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button">
+          <i data-feather="shopping-cart"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- search form -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="ketik disini...">
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+
+      <!-- shopping cart -->
+      <div class="shopping-cart">
+        <div class="cart-items-wrapper"></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total:</span>
+            <span class="total-price">Rp0</span>
+          </div>
+          <a href="#" class="btn-checkout">Checkout</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h2><span>About</span> KopiKito</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang-kami.jpg.jpg" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3>Kenapa memilih kopi kami?</h3>
+          <p>Kami adalah kedai kopi yang berdedikasi menghadirkan biji kopi pilihan terbaik dari berbagai daerah. Setiap sajian kopi kami dibuat dengan passion dan keahlian barista profesional untuk memberikan pengalaman yang tak terlupakan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+      <h2><span>Menu Unggulan</span> Kami</h2>
+
+      <!-- KATEGORI 1: KOPI HITAM -->
+      <div class="menu-category">
+        <h3 class="category-title">Kopi Hitam</h3>
+        <div class="row">
+          <!-- Espresso -->
+          <div class="menu-card"
+            data-name="Espresso"
+            data-price="Rp12.000"
+            data-oldprice="Rp18.000"
+            data-desc="Kopi hitam murni yang kuat dan intens"
+            data-img="img/menu/espresso.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/espresso.jpg" alt="Espresso">
+            </div>
+            <div class="product-content">
+              <h3>Espresso</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp12.000 <span>Rp18.000</span></div>
+            </div>
+          </div>
+
+          <!-- Double Espresso -->
+          <div class="menu-card"
+            data-name="Double Espresso"
+            data-price="Rp15.000"
+            data-oldprice="Rp20.000"
+            data-desc="Dua kali porsi espresso untuk rasa yang lebih kuat"
+            data-img="img/menu/double espresso.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/double espresso.jpg" alt="Double Espresso">
+            </div>
+            <div class="product-content">
+              <h3>Double Espresso</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp15.000 <span>Rp20.000</span></div>
+            </div>
+          </div>
+
+          <!-- Ristretto -->
+          <div class="menu-card"
+            data-name="Ristretto"
+            data-price="Rp12.000"
+            data-oldprice="Rp18.000"
+            data-desc="Espresso shot yang lebih singkat dan pekat"
+            data-img="img/menu/ristretto.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/ristretto.jpg" alt="Ristretto">
+            </div>
+            <div class="product-content">
+              <h3>Ristretto</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp12.000 <span>Rp18.000</span></div>
+            </div>
+          </div>
+
+          <!-- Lungo -->
+          <div class="menu-card"
+            data-name="Lungo"
+            data-price="Rp13.000"
+            data-oldprice="Rp18.000"
+            data-desc="Espresso shot yang lebih panjang dengan air lebih banyak"
+            data-img="img/menu/lungo.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/lungo.jpg" alt="Lungo">
+            </div>
+            <div class="product-content">
+              <h3>Lungo</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp13.000 <span>Rp18.000</span></div>
+            </div>
+          </div>
+
+          <!-- Americano -->
+          <div class="menu-card"
+            data-name="Americano"
+            data-price="Rp15.000"
+            data-oldprice="Rp20.000"
+            data-desc="Espresso dengan air panas, rasa kopi yang smooth"
+            data-img="img/menu/americano.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/americano.jpg" alt="Americano">
+            </div>
+            <div class="product-content">
+              <h3>Americano</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp15.000 <span>Rp20.000</span></div>
+            </div>
+          </div>
+
+          <!-- Long Black -->
+          <div class="menu-card"
+            data-name="Long Black"
+            data-price="Rp15.000"
+            data-oldprice="Rp20.000"
+            data-desc="Espresso dengan air panas yang dituang sebelumnya"
+            data-img="img/menu/long Black.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/long Black.jpg" alt="Long Black">
+            </div>
+            <div class="product-content">
+              <h3>Long Black</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp15.000 <span>Rp20.000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KATEGORI 2: ESPRESSO + SUSU -->
+      <div class="menu-category">
+        <h3 class="category-title">Espresso + Susu</h3>
+        <div class="row">
+          <!-- Cappuccino -->
+          <div class="menu-card"
+            data-name="Cappuccino"
+            data-price="Rp20.000"
+            data-oldprice="Rp28.000"
+            data-desc="Espresso dengan susu berbusa tebal yang lezat"
+            data-img="img/menu/cappuccino.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/cappuccino.jpg" alt="Cappuccino">
+            </div>
+            <div class="product-content">
+              <h3>Cappuccino</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp20.000 <span>Rp28.000</span></div>
+            </div>
+          </div>
+
+          <!-- Latte -->
+          <div class="menu-card"
+            data-name="Latte"
+            data-price="Rp22.000"
+            data-oldprice="Rp30.000"
+            data-desc="Espresso dengan banyak susu steamed dan sedikit foam"
+            data-img="img/menu/latte.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/latte.jpg" alt="Latte">
+            </div>
+            <div class="product-content">
+              <h3>Latte</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp22.000 <span>Rp30.000</span></div>
+            </div>
+          </div>
+
+          <!-- Flat White -->
+          <div class="menu-card"
+            data-name="Flat White"
+            data-price="Rp22.000"
+            data-oldprice="Rp30.000"
+            data-desc="Espresso dengan microfoam susu yang halus dan velvety"
+            data-img="img/menu/flat white.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/flat white.jpg" alt="Flat White">
+            </div>
+            <div class="product-content">
+              <h3>Flat White</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp22.000 <span>Rp30.000</span></div>
+            </div>
+          </div>
+
+          <!-- Piccolo Latte -->
+          <div class="menu-card"
+            data-name="Piccolo Latte"
+            data-price="Rp20.000"
+            data-oldprice="Rp28.000"
+            data-desc="Espresso dengan sedikit susu steamed, porsi kecil"
+            data-img="img/menu/picolo latte.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/picolo latte.jpg" alt="Piccolo Latte">
+            </div>
+            <div class="product-content">
+              <h3>Piccolo Latte</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp20.000 <span>Rp28.000</span></div>
+            </div>
+          </div>
+
+          <!-- Macchiato -->
+          <div class="menu-card"
+            data-name="Macchiato"
+            data-price="Rp18.000"
+            data-oldprice="Rp25.000"
+            data-desc="Espresso dengan sentuhan susu foam, rasa kopi dominan"
+            data-img="img/menu/macchiato.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/macchiato.jpg" alt="Macchiato">
+            </div>
+            <div class="product-content">
+              <h3>Macchiato</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp18.000 <span>Rp25.000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KATEGORI 3: ESPRESSO + RASA -->
+      <div class="menu-category">
+        <h3 class="category-title">Espresso + Rasa</h3>
+        <div class="row">
+          <!-- Mocha -->
+          <div class="menu-card"
+            data-name="Mocha"
+            data-price="Rp25.000"
+            data-oldprice="Rp32.000"
+            data-desc="Espresso dengan susu dan coklat yang creamy"
+            data-img="img/menu/mocha.jpg"
+            data-stars="5">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/mocha.jpg" alt="Mocha">
+            </div>
+            <div class="product-content">
+              <h3>Mocha</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="menu-price">Rp25.000 <span>Rp32.000</span></div>
+            </div>
+          </div>
+
+          <!-- Caramel Latte -->
+          <div class="menu-card"
+            data-name="Caramel Latte"
+            data-price="Rp25.000"
+            data-oldprice="Rp32.000"
+            data-desc="Espresso dengan susu dan sirup caramel yang manis"
+            data-img="img/menu/caramel latte.jpg"
+            data-stars="5">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/caramel latte.jpg" alt="Caramel Latte">
+            </div>
+            <div class="product-content">
+              <h3>Caramel Latte</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="menu-price">Rp25.000 <span>Rp32.000</span></div>
+            </div>
+          </div>
+
+          <!-- Vanilla Latte -->
+          <div class="menu-card"
+            data-name="Vanilla Latte"
+            data-price="Rp25.000"
+            data-oldprice="Rp32.000"
+            data-desc="Espresso dengan susu dan aroma vanilla yang nikmat"
+            data-img="img/menu/vanilla latte.jpg"
+            data-stars="5">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/vanilla latte.jpg" alt="Vanilla Latte">
+            </div>
+            <div class="product-content">
+              <h3>Vanilla Latte</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="menu-price">Rp25.000 <span>Rp32.000</span></div>
+            </div>
+          </div>
+
+          <!-- Hazelnut Latte -->
+          <div class="menu-card"
+            data-name="Hazelnut Latte"
+            data-price="Rp25.000"
+            data-oldprice="Rp32.000"
+            data-desc="Espresso dengan susu dan rasa hazelnut yang gurih"
+            data-img="img/menu/hazelnut latte.jpg"
+            data-stars="5">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/hazelnut latte.jpg" alt="Hazelnut Latte">
+            </div>
+            <div class="product-content">
+              <h3>Hazelnut Latte</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="menu-price">Rp25.000 <span>Rp32.000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KATEGORI 4: NON-ESPRESSO -->
+      <div class="menu-category">
+        <h3 class="category-title">Non + Espresso</h3>
+        <div class="row">
+          <!-- V60 / Pour Over -->
+          <div class="menu-card"
+            data-name="V60 / Pour Over"
+            data-price="Rp18.000"
+            data-oldprice="Rp25.000"
+            data-desc="Kopi pour over dengan cita rasa yang clean dan jernih"
+            data-img="img/menu/pour over.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/pour over.jpg" alt="V60 / Pour Over">
+            </div>
+            <div class="product-content">
+              <h3>V60 / Pour Over</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp18.000 <span>Rp25.000</span></div>
+            </div>
+          </div>
+
+          <!-- French Press -->
+          <div class="menu-card"
+            data-name="French Press"
+            data-price="Rp18.000"
+            data-oldprice="Rp25.000"
+            data-desc="Kopi French Press dengan body yang full dan rich"
+            data-img="img/menu/french press.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/french press.jpg" alt="French Press">
+            </div>
+            <div class="product-content">
+              <h3>French Press</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp18.000 <span>Rp25.000</span></div>
+            </div>
+          </div>
+
+          <!-- Aeropress -->
+          <div class="menu-card"
+            data-name="Aeropress"
+            data-price="Rp20.000"
+            data-oldprice="Rp28.000"
+            data-desc="Kopi Aeropress dengan ekstraksi sempurna dan smooth"
+            data-img="img/menu/aeropress.jpg"
+            data-stars="4">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/aeropress.jpg" alt="Aeropress">
+            </div>
+            <div class="product-content">
+              <h3>Aeropress</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="menu-price">Rp20.000 <span>Rp28.000</span></div>
+            </div>
+          </div>
+
+          <!-- Cold Brew -->
+          <div class="menu-card"
+            data-name="Cold Brew"
+            data-price="Rp22.000"
+            data-oldprice="Rp30.000"
+            data-desc="Kopi cold brew yang smooth, segar, dan rendah asam"
+            data-img="img/menu/cold brew.jpg"
+            data-stars="5">
+            <div class="menu-icons">
+              <a href="#" class="add-to-cart"><i data-feather="shopping-cart"></i></a>
+              <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+            </div>
+            <div class="menu-image">
+              <img src="img/menu/cold brew.jpg" alt="Cold Brew">
+            </div>
+            <div class="product-content">
+              <h3>Cold Brew</h3>
+              <div class="menu-stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="menu-price">Rp22.000 <span>Rp30.000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="contact">
+      <h2><span>Contact</span> KopiKito</h2>
+      <p>ada saran / kritik ? Hubungi kami tanpa ragu!</p>
+      <div class="row">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.531248925778!2d104.6486663!3d-3.2169352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3bbdf41ccc272f%3A0x44c587e8be864639!2sUniversitas%20Sriwijaya%20-%20Kampus%20Indralaya!5e0!3m2!1sid!2sid!4v1772547720121!5m2!1sid!2sid"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map"></iframe>
+        <form action="">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="Nama">
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="Email">
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" placeholder="No Telepon">
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+      </div>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="credit">
+        <p>Created by <a href="">Electrizen 25</a>| &copy;2026</p>
+      </div>
+    </footer>
+
+    <!-- modal temperature start -->
+    <div class="modal" id="temperature-modal">
+      <div class="modal-container temperature-container">
+        <h3>Pilih Suhu Minuman</h3>
+        <p>Mau minum kopi panas atau dingin?</p>
+        <div class="temp-buttons">
+          <button class="temp-btn" id="btn-hot">🔥 Hot</button>
+          <button class="temp-btn" id="btn-ice">🧊 Ice</button>
+        </div>
+      </div>
+    </div>
+    <!-- modal temperature end -->
+
+    <!-- modal sugar start -->
+    <div class="modal" id="sugar-modal">
+      <div class="modal-container temperature-container">
+        <h3>Tambah Gula?</h3>
+        <p>Mau tambah gula atau tidak?</p>
+        <div class="temp-buttons">
+          <button class="temp-btn" id="btn-sugar-yes" style="background-color: #27ae60;">🍬 Yes</button>
+          <button class="temp-btn" id="btn-sugar-no" style="background-color: #888;">🚫 No</button>
+        </div>
+      </div>
+    </div>
+    <!-- modal sugar end -->
+
+    <!-- modal checkout start -->
+    <div class="modal" id="checkout-modal">
+      <div class="modal-container checkout-container">
+        <a href="#" class="close-icon" id="close-checkout"><i data-feather="x"></i></a>
+        <h3>Form Pemesanan</h3>
+
+        <div class="checkout-form">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" id="checkout-name" placeholder="Nama">
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" id="checkout-phone" placeholder="Nomor Telepon">
+          </div>
+
+          <!-- tipe pesanan -->
+          <div class="order-type">
+            <label>Tipe Pesanan:</label>
+            <div class="order-type-buttons">
+              <button class="order-btn active" id="btn-dinein">🍽 Dine In</button>
+              <button class="order-btn" id="btn-takeaway">🥡 Take Away</button>
+              <button class="order-btn" id="btn-delivery">🛵 Delivery</button>
+            </div>
+          </div>
+
+          <!-- alamat (muncul kalau delivery) -->
+          <div class="input-group" id="address-group" style="display: none;">
+            <i data-feather="map-pin"></i>
+            <input type="text" id="checkout-address" placeholder="Alamat Lengkap">
+          </div>
+
+          <!-- catatan -->
+          <div class="input-group">
+            <i data-feather="file-text"></i>
+            <input type="text" id="checkout-note" placeholder="Catatan (opsional)">
+          </div>
+
+          <button class="btn-lanjut" id="btn-lanjut-payment">Lanjut ke Payment</button>
+        </div>
+      </div>
+    </div>
+    <!-- modal checkout end -->
+
+    <!-- modal payment start -->
+    <div class="modal" id="payment-modal">
+      <div class="modal-container checkout-container">
+        <a href="#" class="close-icon" id="close-payment"><i data-feather="x"></i></a>
+        <h3>Pilih Pembayaran</h3>
+
+        <div class="payment-options">
+          <button class="payment-btn active" id="btn-cash">
+            💵 Cash
+          </button>
+          <button class="payment-btn" id="btn-transfer">
+            🏦 Transfer Bank
+          </button>
+          <button class="payment-btn" id="btn-qris">
+            📱 QRIS
+          </button>
+        </div>
+
+        <!-- detail transfer -->
+        <div id="transfer-detail" style="display:none;">
+          <p>Bank BCA</p>
+          <p>No. Rekening: <strong>1234567890</strong></p>
+          <p>Atas Nama: <strong>Kopikito</strong></p>
+        </div>
+
+        <!-- detail qris -->
+        <div id="qris-detail" style="display:none;">
+          <img src="img/qris.jpeg" alt="QRIS" style="width: 15rem; margin: 1rem auto; display: block;">
+          <p style="text-align:center;">Scan QR code untuk membayar</p>
+        </div>
+
+        <div class="order-summary">
+          <h4>Ringkasan Pesanan:</h4>
+          <div id="summary-items"></div>
+          <div class="summary-total">
+            Total: <span id="summary-total-price"></span>
+          </div>
+        </div>
+
+        <button class="btn-lanjut" id="btn-konfirmasi">Konfirmasi Pesanan</button>
+      </div>
+    </div>
+    <!-- modal payment end -->
+
+    <!-- Modal Detail Item -->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img src="" alt="">
+          <div class="product-content">
+            <h3></h3>
+            <p></p>
+            <div class="menu-stars">
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="menu-price"></div>
+            <a href="#" class="modal-add-to-cart">
+              <i data-feather="shopping-cart"></i>
+              <span>Tambahkan Keranjang</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feather icon -->
+    <script>feather.replace();</script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
